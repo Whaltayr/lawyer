@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="pt">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Equipe — Silva & Associados</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="antialiased text-gray-800">
+  <header class="bg-white border-b">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+      <a href="index.html" class="text-2xl font-semibold text-indigo-800">Silva & Associados</a>
+      <nav class="hidden md:flex gap-6 items-center text-gray-700">
+                  <a  href="index.html" class="hover:text-indigo-800">Home</a>
+        <a href="about.html" class="hover:text-indigo-800">Sobre</a>
+        <a href="services.html" class="hover:text-indigo-800">Serviços</a>
+        <a href="team.html" class="hover:text-indigo-800">Equipe</a>
+        <a href="contact.html" class="hover:text-indigo-800">Contato</a>
+      </nav>
+      <button id="navToggleTeam" class="md:hidden p-2 rounded-lg border">☰</button>
+    </div>
+    <div id="mobileMenuTeam" class="md:hidden hidden border-t">
+      <div class="px-6 py-4 flex flex-col gap-3">
+                  <a  href="index.html" class="hover:text-indigo-800">Home</a>
+        <a href="about.html" class="py-2">Sobre</a>
+        <a href="services.html" class="py-2">Serviços</a>
+        <a href="team.html" class="py-2">Equipe</a>
+        <a href="contact.html" class="py-2">Contato</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-7xl mx-auto px-6 py-16">
+    <h1 class="text-3xl font-bold">Nossa Equipe</h1>
+    <p class="mt-3 text-gray-600">Profissionais experientes em diversas áreas do direito.</p>
+
+    <div class="mt-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+      <!-- Repetir para cada membro -->
+      <div class="text-center">
+        <img src="https://images.unsplash.com/photo-1605602517387-ec78b947335e?q=80&w=375&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D alt="João Silva" class="mx-auto rounded-full w-36 h-36 object-cover shadow" />
+        <h3 class="mt-4 font-semibold">Dr. João Silva</h3>
+        <p class="text-gray-500 text-sm">Sócio — Direito Empresarial</p>
+      </div>
+
+      <div class="text-center">
+        <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=abc" alt="Maria Costa" class="mx-auto rounded-full w-36 h-36 object-cover shadow" />
+        <h3 class="mt-4 font-semibold">Dra. Maria Costa</h3>
+        <p class="text-gray-500 text-sm">Associada — Direito Civil</p>
+      </div>
+
+      <div class="text-center">
+        <img src="https://images.unsplash.com/photo-1547425260-76bcadfb4f2c?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=def" alt="Pedro Rocha" class="mx-auto rounded-full w-36 h-36 object-cover shadow" />
+        <h3 class="mt-4 font-semibold">Dr. Pedro Rocha</h3>
+        <p class="text-gray-500 text-sm">Associado — Direito Trabalhista</p>
+      </div>
+
+      <div class="text-center">
+        <img src="https://images.unsplash.com/photo-1642911353098-42efaae7f6d4?q=80&w=387&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Ana Martins" class="mx-auto rounded-full w-36 h-36 object-cover shadow" />
+        <h3 class="mt-4 font-semibold">Dra. Ana Martins</h3>
+        <p class="text-gray-500 text-sm">Consultora — Compliance</p>
+      </div>
+    </div>
+  </main>
+
+  <footer class="bg-gray-900 text-gray-400 py-8 text-center">© 2025 Silva & Associados — Demo.</footer>
+
+  <script>
+    const navToggleTeam = document.getElementById('navToggleTeam');
+    const mobileMenuTeam = document.getElementById('mobileMenuTeam');
+    navToggleTeam.addEventListener('click', () => { mobileMenuTeam.classList.toggle('hidden'); });
+  </script>
+</body>
+</html>

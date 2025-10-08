@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="pt">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Silva & Associados — Advocacia</title>
+    <meta name="description"
+        content="Silva & Associados — Advocacia empresarial e civil. Consultoria, defesa e compliance." />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Pequeno ajuste para performance e tipografia */
+        body {
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+    </style>
+</head>
+
+<body class="antialiased text-gray-800 bg-white">
+    <!-- Navbar -->
+    <header class="bg-white border-b">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+            <a href="index.html" class="text-2xl font-semibold text-indigo-800">Silva & Associados</a>
+            <nav class="hidden md:flex gap-6 items-center text-gray-700">
+                <a href="index.html" class="hover:text-indigo-800">Home</a>
+                <a href="about.html" class="hover:text-indigo-800">Sobre</a>
+                <a href="services.html" class="hover:text-indigo-800">Serviços</a>
+                <a href="team.html" class="hover:text-indigo-800">Equipe</a>
+                <a href="contact.html" class="hover:text-indigo-800">Contato</a>
+            </nav>
+            <button id="navToggle" class="md:hidden p-2 rounded-lg border" aria-label="Abrir menu">☰</button>
+        </div>
+        <!-- Mobile menu -->
+        <div id="mobileMenu" class="md:hidden hidden border-t">
+            <div class="px-6 py-4 flex flex-col gap-3">
+                <a href="index.html" class="hover:text-indigo-800">Home</a>
+                <a href="about.html" class="py-2">Sobre</a>
+                <a href="services.html" class="py-2">Serviços</a>
+                <a href="team.html" class="py-2">Equipe</a>
+                <a href="contact.html" class="py-2">Contato</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <main>
+        <section class="bg-gradient-to-r from-slate-900 to-indigo-900 text-white">
+            <div class="max-w-7xl mx-auto px-6 py-20 flex flex-col lg:flex-row items-center gap-10">
+                <div class="flex-1">
+                    <h1 class="text-4xl lg:text-5xl font-extrabold leading-tight">Protegemos direitos. Criamos segurança
+                        jurídica.</h1>
+                    <p class="mt-6 text-lg opacity-90">Assessoria jurídica completa para empresas e pessoas —
+                        estratégia, prevenção e defesa com excelência.</p>
+                    <div class="mt-8 flex flex-wrap gap-4">
+                        <a href="contact.html"
+                            class="px-6 py-3 bg-white text-indigo-900 rounded-lg font-semibold">Agendar Consulta</a>
+                        <a href="services.html" class="px-6 py-3 border border-white rounded-lg">Ver Serviços</a>
+                    </div>
+                </div>
+                <div class="flex-1">
+                    <img src="https://images.unsplash.com/photo-1589829545856-d10d557cf95f?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                        alt="Advogados" class="rounded-xl shadow-2xl w-full object-cover" />
+                </div>
+            </div>
+        </section>
+
+        <!-- Quick services -->
+        <section class="max-w-7xl mx-auto px-6 py-16">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="p-6 border rounded-lg hover:shadow-lg transition">
+                    <h3 class="font-semibold text-xl">Consultoria Empresarial</h3>
+                    <p class="mt-2 text-gray-600">Contratos, compliance e estrutura societária para proteger seu
+                        negócio.</p>
+                </div>
+                <div class="p-6 border rounded-lg hover:shadow-lg transition">
+                    <h3 class="font-semibold text-xl">Contencioso Civil</h3>
+                    <p class="mt-2 text-gray-600">Defesa em litígios com foco em solução rápida e eficaz.</p>
+                </div>
+                <div class="p-6 border rounded-lg hover:shadow-lg transition">
+                    <h3 class="font-semibold text-xl">Direito Trabalhista</h3>
+                    <p class="mt-2 text-gray-600">Assessoria preventiva e defesa em reclamações trabalhistas.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Trust / stats -->
+        <section class="bg-gray-50 py-12">
+            <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+                <div>
+                    <div class="text-3xl font-bold text-indigo-800">+10</div>
+                    <p class="text-gray-600 mt-1">Anos de experiência</p>
+                </div>
+                <div>
+                    <div class="text-3xl font-bold text-indigo-800">250+</div>
+                    <p class="text-gray-600 mt-1">Casos atendidos</p>
+                </div>
+                <div>
+                    <div class="text-3xl font-bold text-indigo-800">99%</div>
+                    <p class="text-gray-600 mt-1">Satisfação de clientes</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer CTA -->
+        <section class="max-w-7xl mx-auto px-6 py-12">
+            <div
+                class="bg-indigo-900 text-white rounded-lg p-8 flex flex-col md:flex-row items-center justify-between gap-6">
+                <div>
+                    <h3 class="text-2xl font-bold">Precisa de aconselhamento jurídico agora?</h3>
+                    <p class="mt-2 opacity-90">Agende uma consulta inicial sem compromisso.</p>
+                </div>
+                <div>
+                    <a href="contact.html"
+                        class="px-6 py-3 bg-white text-indigo-900 rounded-lg font-semibold">Contacte-nos</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-gray-900 text-gray-400 py-8">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+            <p>© 2025 Silva & Associados — Demo institucional.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Menu mobile toggle
+        const navToggle = document.getElementById('navToggle');
+        const mobileMenu = document.getElementById('mobileMenu');
+        navToggle.addEventListener('click', () => { mobileMenu.classList.toggle('hidden'); });
+    </script>
+</body>
+
+</html>

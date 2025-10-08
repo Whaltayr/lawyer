@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="pt">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Serviços — Silva & Associados</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="antialiased text-gray-800">
+    <header class="bg-white border-b">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+            <a href="index.html" class="text-2xl font-semibold text-indigo-800">Silva & Associados</a>
+            <nav class="hidden md:flex gap-6 items-center text-gray-700">
+                <a href="index.html" class="hover:text-indigo-800">Home</a>
+                <a href="about.html" class="hover:text-indigo-800">Sobre</a>
+                <a href="services.html" class="hover:text-indigo-800">Serviços</a>
+                <a href="team.html" class="hover:text-indigo-800">Equipe</a>
+                <a href="contact.html" class="hover:text-indigo-800">Contato</a>
+            </nav>
+            <button id="navToggleServices" class="md:hidden p-2 rounded-lg border">☰</button>
+        </div>
+        <div id="mobileMenuServices" class="md:hidden hidden border-t">
+            <div class="px-6 py-4 flex flex-col gap-3">
+                <a href="index.html" class="hover:text-indigo-800">Home</a>
+                <a href="about.html" class="py-2">Sobre</a>
+                <a href="services.html" class="py-2">Serviços</a>
+                <a href="team.html" class="py-2">Equipe</a>
+                <a href="contact.html" class="py-2">Contato</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto px-6 py-16">
+        <h1 class="text-3xl font-bold">Nossos Serviços</h1>
+        <p class="mt-3 text-gray-600">Atuamos em áreas estratégicas para garantir segurança jurídica ao seu negócio e a
+            sua família.</p>
+
+        <div class="mt-8 grid gap-8">
+            <article class="p-6 border rounded-lg">
+                <h2 class="font-semibold text-xl">Direito Empresarial</h2>
+                <p class="mt-2 text-gray-600">Constituição de empresas, contratos comerciais, due diligence e
+                    compliance.</p>
+            </article>
+
+            <article class="p-6 border rounded-lg">
+                <h2 class="font-semibold text-xl">Direito Civil</h2>
+                <p class="mt-2 text-gray-600">Contratos civis, responsabilidade civil, sucessões e família.</p>
+            </article>
+
+            <article class="p-6 border rounded-lg">
+                <h2 class="font-semibold text-xl">Direito Trabalhista</h2>
+                <p class="mt-2 text-gray-600">Assessoria trabalhista preventiva e contenciosa para empresas e
+                    empregados.</p>
+            </article>
+
+            <article class="p-6 border rounded-lg">
+                <h2 class="font-semibold text-xl">Contencioso & Arbitragem</h2>
+                <p class="mt-2 text-gray-600">Estratégia processual, mediação e arbitragem comercial.</p>
+            </article>
+        </div>
+    </main>
+
+    <footer class="bg-gray-900 text-gray-400 py-8 text-center">© 2025 Silva & Associados — Demo.</footer>
+
+    <script>
+        const navToggleServices = document.getElementById('navToggleServices');
+        const mobileMenuServices = document.getElementById('mobileMenuServices');
+        navToggleServices.addEventListener('click', () => { mobileMenuServices.classList.toggle('hidden'); });
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="pt">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sobre — Silva & Associados</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="antialiased text-gray-800">
+  <header class="bg-white border-b">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+      <a href="index.html" class="text-2xl font-semibold text-indigo-800">Silva & Associados</a>
+      <nav class="hidden md:flex gap-6 items-center text-gray-700">
+           <a href="index.html" class="hover:text-indigo-800">Home</a>
+        <a href="about.html" class="hover:text-indigo-800">Sobre</a>
+        <a href="services.html" class="hover:text-indigo-800">Serviços</a>
+        <a href="team.html" class="hover:text-indigo-800">Equipe</a>
+        <a href="contact.html" class="hover:text-indigo-800">Contato</a>
+      </nav>
+      <button id="navToggleAbout" class="md:hidden p-2 rounded-lg border">☰</button>
+    </div>
+    <div id="mobileMenuAbout" class="md:hidden hidden border-t">
+      <div class="px-6 py-4 flex flex-col gap-3">
+           <a          href="           index.html" class="hover:text-indigo-800">Home</a>
+        <a href="about.html" class="py-2">Sobre</a>
+        <a href="services.html" class="py-2">Serviços</a>
+        <a href="team.html" class="py-2">Equipe</a>
+        <a href="contact.html" class="py-2">Contato</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-7xl mx-auto px-6 py-16">
+    <div class="grid lg:grid-cols-2 gap-12 items-center">
+      <div>
+        <h1 class="text-4xl font-extrabold">Quem Somos</h1>
+        <p class="mt-6 text-gray-600">Fundada com o propósito de oferecer aconselhamento jurídico de alto padrão, nossa firma combina tradição e práticas modernas para oferecer soluções eficazes e éticas.</p>
+        <ul class="mt-6 space-y-3 text-gray-700">
+          <li>• Abordagem estratégica e personalizada</li>
+          <li>• Atuação preventiva e contenciosa</li>
+          <li>• Foco em resultados mensuráveis</li>
+        </ul>
+      </div>
+      <div>
+        <img src="https://images.unsplash.com/photo-1619771766980-368d32e44b82?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Escritório" class="rounded-xl shadow-lg w-full object-cover">
+      </div>
+    </div>
+  </main>
+
+  <footer class="bg-gray-900 text-gray-400 py-8 text-center">© 2025 Silva & Associados — Demo.</footer>
+
+  <script>
+    const navToggleAbout = document.getElementById('navToggleAbout');
+    const mobileMenuAbout = document.getElementById('mobileMenuAbout');
+    navToggleAbout.addEventListener('click', () => { mobileMenuAbout.classList.toggle('hidden'); });
+  </script>
+</body>
+</html>
